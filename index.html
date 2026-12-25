@@ -432,34 +432,40 @@ body{font-family:'Lora',serif}
 }
 
 
-/* Accordion-style curtain lift: the cover gathers into soft horizontal folds */
+/* A fabric curtain rolls upward into a narrow valance over two seconds */
 .intro.is-opening{
   position:fixed;inset:0;z-index:50;width:100%;height:100svh;min-height:100svh;
   transform-origin:top center;will-change:transform,opacity,filter;
   box-shadow:0 30px 60px #2b101b42;
-  animation:curtainAccordion 2s cubic-bezier(.68,0,.24,1) forwards;
+  animation:curtainRollUp 2s cubic-bezier(.55,.05,.25,1) forwards;
   background-image:
-    repeating-linear-gradient(90deg,transparent 0 34px,#8d6a3d0b 36px,#fff9ee66 43px,transparent 54px),
-    radial-gradient(ellipse at 50% 35%,#fffaf2 0,#f5ead7 58%,#ead9bd 100%);
+    repeating-linear-gradient(90deg,transparent 0 26px,#8d6a3d12 28px,#fff9ee70 35px,transparent 47px),
+    linear-gradient(180deg,#fffdf8 0%,#f7eddd 48%,#ead9bd 100%);
 }
-.intro.is-opening .intro-inner{animation:curtainContentFold 1.15s ease-in forwards}
+.intro.is-opening:before{
+  box-shadow:0 8px 16px #42121f28,inset 0 0 0 1px #d9bd83;
+}
+.intro.is-opening:after{
+  box-shadow:0 5px 12px #42121f18;
+}
+.intro.is-opening .intro-inner{animation:curtainContentRoll 1.05s ease-in forwards}
 .intro.is-opening:before,.intro.is-opening:after{
-  animation:curtainBorderFold 1.8s ease-in forwards;
+  animation:curtainBorderRoll 1.85s ease-in forwards;
 }
-@keyframes curtainAccordion{
-  0%{transform:perspective(1200px) rotateX(0) scaleY(1);opacity:1;filter:brightness(1)}
-  24%{transform:perspective(1200px) rotateX(-10deg) scaleY(.88);opacity:1;filter:brightness(1.02)}
-  48%{transform:perspective(1200px) rotateX(24deg) scaleY(.66);opacity:1;filter:brightness(1.04)}
-  72%{transform:perspective(1200px) rotateX(-32deg) scaleY(.38);opacity:.92;filter:brightness(1.08)}
-  100%{transform:perspective(1200px) rotateX(76deg) scaleY(.06);opacity:0;filter:brightness(1.12)}
+@keyframes curtainRollUp{
+  0%{transform:perspective(1400px) translateY(0) scaleY(1);opacity:1;filter:brightness(1)}
+  18%{transform:perspective(1400px) translateY(-2%) scaleY(.88);opacity:1;filter:brightness(1.015)}
+  45%{transform:perspective(1400px) translateY(-12%) scaleY(.62);opacity:1;filter:brightness(1.035)}
+  72%{transform:perspective(1400px) translateY(-35%) scaleY(.34);opacity:.98;filter:brightness(1.06)}
+  100%{transform:perspective(1400px) translateY(-100%) scaleY(.08);opacity:0;filter:brightness(1.1)}
 }
-@keyframes curtainContentFold{
+@keyframes curtainContentRoll{
   0%{transform:translateY(0) scale(1);opacity:1}
-  100%{transform:translateY(-24px) scale(.96);opacity:0}
+  100%{transform:translateY(-38px) scale(.97);opacity:0}
 }
-@keyframes curtainBorderFold{
+@keyframes curtainBorderRoll{
   0%{opacity:1}
-  65%{opacity:.55}
+  70%{opacity:.6}
   100%{opacity:0}
 }
 @media(prefers-reduced-motion:reduce){
@@ -524,7 +530,7 @@ function openInvite(){
  cover.classList.add('is-opening');
  window.scrollTo(0,0);
  cover.addEventListener('animationend',function finishReveal(event){
-  if(event.animationName!=='curtainRaise')return;
+  if(event.animationName!=='curtainRollUp')return;
   cover.style.display='none';
   cover.classList.remove('is-opening');
   window.scrollTo(0,0);
