@@ -249,13 +249,61 @@ body{font-family:'Lora',serif}
  .site .closing{padding:48px 26px 55px}
 }
 
+
+/* Clickable map directions and live countdown */
+.site .venue-detail{grid-column:1 / -1}
+.site .map-link{
+ display:inline-block;position:relative;z-index:2;margin-top:10px;
+ color:#7b5123;font-family:'Cinzel',serif;font-size:11px;font-weight:600;
+ letter-spacing:.055em;text-decoration:none;border-bottom:1px solid #b18a4b;
+ padding:3px 0 4px;transition:color .2s,border-color .2s
+}
+.site .map-link:hover{color:#641c2c;border-color:#641c2c}
+.countdown-section{padding:20px 24px 54px;background:transparent;text-align:center}
+.countdown-card{
+ max-width:780px;margin:auto;padding:34px 24px 30px;
+ border:1px solid #b18a4b;outline:1px solid #d8bd88;outline-offset:4px;
+ background:linear-gradient(135deg,#fffdf8,#f8efdf);
+ box-shadow:0 14px 34px #4b2c1a12
+}
+.countdown-ornament{color:#a77a32;font-size:17px;letter-spacing:.2em;margin-bottom:12px}
+.countdown-title{font-family:'Cinzel',serif;color:#5b1928;font-size:clamp(19px,3.5vw,25px);letter-spacing:.07em}
+.countdown-subtitle{font-family:'Lora',serif;color:#756047;font-size:13px;line-height:1.7;margin:9px 0 22px}
+.countdown-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:580px;margin:0 auto}
+.count-unit{padding:16px 8px 13px;border:1px solid #d0b783;background:linear-gradient(145deg,#fffdf8,#f5ead7);box-shadow:inset 0 0 0 2px #fffaf2}
+.count-unit strong{display:block;font-family:'Cinzel',serif;font-size:clamp(25px,5vw,38px);line-height:1.2;color:#641c2c;font-variant-numeric:tabular-nums}
+.count-unit span{display:block;margin-top:7px;font-family:'Cinzel',serif;font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:#8b6837}
+.countdown-date{margin-top:20px;font-family:'Cinzel',serif;color:#8b6837;font-size:11px;letter-spacing:.12em}
+@media(max-width:520px){
+ .site .venue-detail{grid-column:auto}
+ .countdown-section{padding:12px 20px 42px}
+ .countdown-card{padding:28px 14px 24px}
+ .countdown-grid{gap:6px}
+ .count-unit{padding:13px 4px 11px}
+ .count-unit span{font-size:8px;letter-spacing:.1em}
+}
+
 </style></head>
 <body>
 <section class="intro" id="intro"><div class="intro-sparkles" aria-hidden="true"></div><div class="intro-inner"><div class="rule"></div><div class="deity-pair"><div class="deity-card"><div class="deity-frame"><img src="480767999_1055614833264157_4630654355777426632_n.jpg" alt="Sri Shankaranarayana"></div><div class="deity-label">Sri Shankaranarayana</div></div><div class="deity-card"><div class="deity-frame"><img src="InDown.ai_590399013_17900615469345879_3956352712601490527_n.jpg" alt="Sri Brahmi Durga Parameshwari"></div><div class="deity-label">Sri Brahmi Durga Parameshwari</div></div></div><div class="blessing-bridge"><span class="bridge-line"></span><span class="bridge-star">✦</span><span class="bridge-copy">Blessed by Lord Shankaranarayana<br>and Goddess Brahmi Durga Parameshwari</span><span class="bridge-star">✦</span><span class="bridge-line"></span></div><h1>Brahmopadesha</h1><div class="sub">of <span>Chi. Samartha</span></div><p style="font-family:'Cinzel',serif;font-size:20px;color:#765d40;margin-top:18px">A day of learning, blessings and new beginnings</p><div class="open-cue" aria-hidden="true"><span class="cue-hand">👇</span><span class="cue-label">Tap here to open</span></div><button class="open" onclick="openInvite()">Open the Invitation</button><div class="hint">20 JANUARY 2027 · BAREGUNDI</div></div></section>
 <main class="site" id="site">
 <header class="hero"><div class="kicker">Sri Shankaranarayana Prasanna</div><h2>Brahmopadesha Ceremony</h2><p class="lead">With the divine grace of Sri Shankaranarayana and the blessings of our elders, the Chatra Family of Baregundi cordially invite you and your family to join us on this auspicious occasion.</p><div class="name">Chi. Samartha</div><div class="name-note">Brahmopadesha</div><div class="clipart-wrap"><img class="brahmopadesha-clipart" src="brahmopadesham-clipart-2.png" alt="Traditional illustration of a young boy seated in prayer during Brahmopadesha"></div><div class="rule"></div></header>
 <section class="section"><div class="card"><div class="family-label">Grandson of</div><div class="blessings">Ganapati Chatra &amp; Saroja</div><div class="rule"></div><div class="family-label">Son of</div><div class="family">Umesh Chatra &amp; Uma Chatra</div><p>We would be delighted to have you with us as Chi. Samartha takes this important step in his spiritual journey.</p></div></section>
-<section class="section" style="padding-top:8px"><div class="card"><h3>Ceremony Details</h3><div class="details"><div class="detail"><small>Date</small><strong>Wednesday<br>20 January 2027</strong></div><div class="detail"><small>Muhurtham</small><strong>9:55 AM</strong><span>Auspicious time</span></div><div class="detail"><small>Venue</small><strong>Baregundi</strong></div><div class="detail"><small>Lunch</small><strong>12:30 PM onwards</strong></div></div></div></section>
+<section class="section" style="padding-top:8px"><div class="card"><h3>Ceremony Details</h3><div class="details"><div class="detail"><small>Date</small><strong>Wednesday<br>20 January 2027</strong></div><div class="detail"><small>Muhurtham</small><strong>9:55 AM</strong><span>Auspicious time</span></div><div class="detail venue-detail"><small>Venue</small><strong>Baregundi</strong><a class="map-link" href="https://maps.app.goo.gl/rrXJCCuHmj6nw7kf8" target="_blank" rel="noopener noreferrer">Click here for location &amp; directions ↗</a></div><div class="detail"><small>Lunch</small><strong>12:30 PM onwards</strong></div></div></div></section>
+<section class="countdown-section" aria-label="Countdown to the Brahmopadesha ceremony">
+  <div class="countdown-card">
+    <div class="countdown-ornament">✧ &nbsp; ✦ &nbsp; ✧</div>
+    <div class="countdown-title">The Auspicious Day Approaches</div>
+    <p class="countdown-subtitle">Counting down to Chi. Samartha’s Brahmopadesha</p>
+    <div class="countdown-grid" id="countdown" role="timer" aria-live="off">
+      <div class="count-unit"><strong id="days">--</strong><span>Days</span></div>
+      <div class="count-unit"><strong id="hours">--</strong><span>Hours</span></div>
+      <div class="count-unit"><strong id="minutes">--</strong><span>Minutes</span></div>
+      <div class="count-unit"><strong id="seconds">--</strong><span>Seconds</span></div>
+    </div>
+    <div class="countdown-date">20 January 2027 &nbsp; · &nbsp; 9:55 AM</div>
+  </div>
+</section>
 <section class="closing"><div class="gold">We look forward to your gracious presence and good wishes.</div><h3>With regards</h3><p>The Chatra Family</p><p>Baregundi</p></section>
 </main>
 <script>
@@ -283,4 +331,39 @@ document.querySelectorAll('img.portrait').forEach(function(img){
 
 function openInvite(){document.getElementById('intro').style.display='none';document.getElementById('site').classList.add('show');window.scrollTo(0,0);for(let i=0;i<24;i++){let s=document.createElement('i');s.className='spark';s.style.left=Math.random()*100+'vw';s.style.animationDuration=(5+Math.random()*7)+'s';s.style.animationDelay=Math.random()*5+'s';document.body.appendChild(s)}}
 function shareInvite(){if(navigator.share){navigator.share({title:'Samartha · Brahmopadesha',text:'Please join us and bless Samartha on the auspicious occasion of his Brahmopadesha on 20 January 2027 at Baregundi.'}).catch(()=>{})}else if(navigator.clipboard){navigator.clipboard.writeText('Samartha’s Brahmopadesha\n20 January 2027 · Muhurtham 9:55 AM\nBaregundi · Lunch 12:30 PM onwards').then(()=>alert('Invitation details copied.'))}}
+
+/* Live countdown to the ceremony: local time in India */
+(function(){
+ const target = new Date('2027-01-20T09:55:00+05:30').getTime();
+ const fields = {
+  days: document.getElementById('days'),
+  hours: document.getElementById('hours'),
+  minutes: document.getElementById('minutes'),
+  seconds: document.getElementById('seconds')
+ };
+ function updateCountdown(){
+  const remaining = target - Date.now();
+  if(remaining <= 0){
+   Object.values(fields).forEach(function(el){if(el)el.textContent='00';});
+   const title=document.querySelector('.countdown-title');
+   if(title)title.textContent='The Auspicious Day Is Here';
+   const subtitle=document.querySelector('.countdown-subtitle');
+   if(subtitle)subtitle.textContent='Today, we celebrate Chi. Samartha’s Brahmopadesha.';
+   return;
+  }
+  const totalSeconds=Math.floor(remaining/1000);
+  const values={
+   days:Math.floor(totalSeconds/86400),
+   hours:Math.floor((totalSeconds%86400)/3600),
+   minutes:Math.floor((totalSeconds%3600)/60),
+   seconds:totalSeconds%60
+  };
+  Object.keys(values).forEach(function(key){
+   if(fields[key])fields[key].textContent=String(values[key]).padStart(2,'0');
+  });
+ }
+ updateCountdown();
+ window.setInterval(updateCountdown,1000);
+})();
+
 </script></body></html>
