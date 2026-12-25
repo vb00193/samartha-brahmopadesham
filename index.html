@@ -437,14 +437,14 @@ body{font-family:'Lora',serif}
   position:fixed;inset:0;z-index:50;width:100%;height:100svh;min-height:100svh;
   transform-origin:top center;will-change:transform,opacity,filter;
   box-shadow:0 30px 60px #2b101b42;
-  animation:curtainAccordion 1.7s cubic-bezier(.68,0,.24,1) forwards;
+  animation:curtainAccordion 2s cubic-bezier(.68,0,.24,1) forwards;
   background-image:
     repeating-linear-gradient(90deg,transparent 0 34px,#8d6a3d0b 36px,#fff9ee66 43px,transparent 54px),
     radial-gradient(ellipse at 50% 35%,#fffaf2 0,#f5ead7 58%,#ead9bd 100%);
 }
-.intro.is-opening .intro-inner{animation:curtainContentFold .75s ease-in forwards}
+.intro.is-opening .intro-inner{animation:curtainContentFold 1.15s ease-in forwards}
 .intro.is-opening:before,.intro.is-opening:after{
-  animation:curtainBorderFold 1.45s ease-in forwards;
+  animation:curtainBorderFold 1.8s ease-in forwards;
 }
 @keyframes curtainAccordion{
   0%{transform:perspective(1200px) rotateX(0) scaleY(1);opacity:1;filter:brightness(1)}
