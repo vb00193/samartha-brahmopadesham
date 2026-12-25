@@ -162,6 +162,93 @@ body{font-family:'Lora',serif}
  .site .closing{padding:40px 24px 48px}
  .site .closing h3{font-size:26px}
 }
+
+/* Complete inner-page redesign: ceremonial ivory paper, temple-inspired goldwork */
+.site{
+  background-color:#f6eddd;
+  background-image:
+    radial-gradient(ellipse at 50% 0%,#fffdf7 0%,#f8f0e2 46%,transparent 76%),
+    repeating-linear-gradient(0deg,transparent 0 31px,#a77a3208 31px 32px),
+    repeating-linear-gradient(90deg,transparent 0 31px,#a77a3207 31px 32px);
+}
+.site:before{inset:12px;border:1px solid #a77a32;box-shadow:inset 0 0 0 3px #f6eddd,inset 0 0 0 4px #c4a05f88}
+.site:after{inset:20px;border:1px solid #c4a05f88}
+.site .hero{padding:76px 24px 48px;max-width:900px}
+.site .hero:before{
+  content:"❧  ✦  ❧";display:block;color:#a77a32;font-family:Georgia,serif;
+  font-size:23px;letter-spacing:.28em;margin:0 auto 22px;opacity:.9
+}
+.site .hero .kicker{font-size:11px;letter-spacing:.25em;color:#8b6837}
+.site .hero h2{font-size:clamp(31px,5.2vw,46px);margin:13px 0 17px;color:#5b1928}
+.site .hero .lead{max-width:620px;font-size:15px;line-height:1.95;color:#65513d}
+.site .name{font-size:clamp(39px,6vw,52px);text-shadow:0 2px #fffdf7}
+.site .name-note{font-size:15px;letter-spacing:.22em;color:#98733c;text-transform:uppercase}
+.site .clipart-wrap{
+  width:min(190px,48vw);margin:18px auto 12px;padding:10px;
+  border:1px solid #c4a05f;border-radius:50%;
+  background:radial-gradient(circle,#fffdf8 0%,#f4e7d0 72%,#ead6b5 100%);
+  box-shadow:0 0 0 5px #b18a4b12,0 8px 22px #42121f12
+}
+.site .brahmopadesha-clipart{width:100%;max-height:190px;object-fit:contain}
+.site .hero .rule{margin:24px auto 0}
+.site .section{padding:38px 24px}
+.site .card{
+  max-width:720px;padding:46px clamp(24px,6vw,64px);
+  border:1px solid #b18a4b;outline:1px solid #d8bd88;outline-offset:4px;
+  background:linear-gradient(135deg,#fffdf8 0%,#fbf4e8 52%,#f5ead7 100%);
+  box-shadow:0 14px 34px #4b2c1a12; 
+}
+.site .card:before{inset:9px;border:1px solid #c4a05f88}
+.site .card:after{
+  content:"✥";top:-13px;font-size:20px;padding:0 13px;
+  color:#9d773c;background:#f9f1e3
+}
+.site .family-label{margin:8px 0 10px;font-size:10px;letter-spacing:.25em;color:#8e6a38}
+.site .blessings,.site .family{font-size:clamp(19px,3vw,23px);color:#5b1928}
+.site .card .rule{margin:22px auto}
+.site .card p{font-size:14px;line-height:1.95;color:#64513f;margin:22px auto 0}
+.site .section[style*="padding-top"]{padding-top:12px!important;padding-bottom:56px}
+.site .section[style*="padding-top"] .card{max-width:780px}
+.site .section[style*="padding-top"] .card h3{
+  font-size:27px;letter-spacing:.09em;margin:0 0 25px;
+  padding-bottom:17px;border-bottom:1px solid #d4bd91;position:relative
+}
+.site .section[style*="padding-top"] .card h3:after{
+  content:"✦";position:absolute;left:50%;bottom:-9px;transform:translateX(-50%);
+  background:#fbf4e8;padding:0 12px;color:#a77a32;font-size:13px
+}
+.site .details{gap:13px}
+.site .detail{
+  min-height:112px;display:flex;flex-direction:column;justify-content:center;
+  border:1px solid #d0b783;background:linear-gradient(145deg,#fffdf8,#f7eddd);
+  padding:20px 12px;box-shadow:inset 0 0 0 3px #fffaf2
+}
+.site .detail small{font-size:9px;letter-spacing:.24em;color:#8b6837}
+.site .detail strong{font-size:18px;line-height:1.55;color:#5b1928}
+.site .detail span{font-size:12px;color:#79664f}
+.site .closing{
+  padding:57px 24px 66px;
+  background:radial-gradient(ellipse at 50% 0%,#713044 0%,#4b1422 75%);
+  border-top:3px double #c6a363;border-bottom:8px solid #3d101c;
+  box-shadow:inset 0 1px #e1c58b,inset 0 -1px #c6a363
+}
+.site .closing:before{content:"❧  ✦  ❧";font-size:21px;letter-spacing:.3em;color:#d6b979;margin-bottom:17px}
+.site .closing .gold{font-family:'Lora',serif;font-size:14px;line-height:1.9;color:#f2e3c5;letter-spacing:.025em}
+.site .closing h3{font-size:31px;color:#e4c98f;margin:15px 0 12px}
+.site .closing p{font-size:17px;line-height:1.8;color:#fff8ed}
+@media(max-width:520px){
+ .site:before{inset:9px}.site:after{inset:16px}
+ .site .hero{padding:55px 24px 34px}
+ .site .hero:before{font-size:19px;margin-bottom:17px}
+ .site .hero .lead{font-size:14px;line-height:1.85}
+ .site .clipart-wrap{width:170px}
+ .site .section{padding:29px 20px}
+ .site .card{padding:38px 22px}
+ .site .detail{min-height:100px}
+ .site .section[style*="padding-top"]{padding-bottom:42px}
+ .site .closing{padding:48px 26px 55px}
+}
+
 </style></head>
 <body>
 <section class="intro" id="intro"><div class="intro-sparkles" aria-hidden="true"></div><div class="intro-inner"><div class="rule"></div><div class="deity-pair"><div class="deity-card"><div class="deity-frame"><img src="480767999_1055614833264157_4630654355777426632_n.jpg" alt="Sri Shankaranarayana"></div><div class="deity-label">Sri Shankaranarayana</div></div><div class="deity-card"><div class="deity-frame"><img src="InDown.ai_590399013_17900615469345879_3956352712601490527_n.jpg" alt="Sri Brahmi Durga Parameshwari"></div><div class="deity-label">Sri Brahmi Durga Parameshwari</div></div></div><div class="blessing-bridge"><span class="bridge-line"></span><span class="bridge-star">✦</span><span class="bridge-copy">Blessed by Lord Shankaranarayana<br>and Goddess Brahmi Durga Parameshwari</span><span class="bridge-star">✦</span><span class="bridge-line"></span></div><h1>Brahmopadesha</h1><div class="sub">of <span>Chi. Samartha</span></div><p style="font-family:'Cinzel',serif;font-size:20px;color:#765d40;margin-top:18px">A day of learning, blessings and new beginnings</p><div class="open-cue" aria-hidden="true"><span class="cue-hand">👇</span><span class="cue-label">Tap here to open</span></div><button class="open" onclick="openInvite()">Open the Invitation</button><div class="hint">20 JANUARY 2027 · BAREGUNDI</div></div></section>
