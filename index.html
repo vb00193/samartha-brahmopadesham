@@ -57,6 +57,22 @@
 .open:focus-visible{outline:2px solid #8f672f;outline-offset:6px}
 @media(max-width:420px){.open{min-width:215px;padding:15px 28px;gap:10px}}
 
+
+/* Richer antique-gold double border on the opening page */
+.intro:before{
+  inset:16px;
+  border:1.5px solid #a77a32;
+  box-shadow:0 0 0 1px #fff8e8, inset 0 0 0 1px #d9bd83;
+}
+.intro:after{
+  inset:25px;
+  border:1px solid #c4a05f;
+  box-shadow:0 0 0 1px #a77a3222;
+}
+@media(max-width:520px){
+  .intro:before{inset:12px}
+  .intro:after{inset:19px}
+}
 </style></head>
 <body>
 <section class="intro" id="intro"><div class="intro-inner"><div class="rule"></div><div class="deity-pair"><div class="deity-card"><div class="deity-frame"><img src="480767999_1055614833264157_4630654355777426632_n.jpg" alt="Sri Shankaranarayana"></div><div class="deity-label">Sri Shankaranarayana</div></div><div class="deity-card"><div class="deity-frame"><img src="InDown.ai_590399013_17900615469345879_3956352712601490527_n.jpg" alt="Sri Brahmi Durga Parameshwari"></div><div class="deity-label">Sri Brahmi Durga Parameshwari</div></div></div><div class="blessing-bridge"><span class="bridge-line"></span><span class="bridge-star">✦</span><span class="bridge-copy">Blessed by Lord Shankaranarayana<br>and Goddess Brahmi Durga Parameshwari</span><span class="bridge-star">✦</span><span class="bridge-line"></span></div><h1>Brahmopadesha</h1><div class="sub">of <span>Samartha</span></div><p style="font-family:'Cormorant Garamond',serif;font-size:20px;color:#765d40;margin-top:18px">A day of learning, blessings and new beginnings</p><div class="open-cue" aria-hidden="true"><span class="cue-hand">👇</span><span class="cue-label">Tap here to open</span></div><button class="open" onclick="openInvite()">Open the Invitation</button><div class="hint">20 JANUARY 2027 · BAREGUNDI</div></div></section>
