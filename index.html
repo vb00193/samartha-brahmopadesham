@@ -431,6 +431,29 @@ body{font-family:'Lora',serif}
   text-shadow:0 1px 0 #fff8ed;
 }
 
+
+/* Curtain-raiser transition: the opening cover lifts upward to reveal the invitation */
+.intro.is-opening{
+  position:fixed;inset:0;z-index:50;width:100%;height:100svh;min-height:100svh;
+  transform-origin:top center;will-change:transform,opacity;
+  box-shadow:0 28px 55px #2b101b35;
+  animation:curtainRaise 1.45s cubic-bezier(.72,0,.22,1) forwards;
+}
+.intro.is-opening .intro-inner{animation:coverContentsLift 1.05s ease-in forwards}
+@keyframes curtainRaise{
+  0%{transform:translateY(0);opacity:1}
+  72%{opacity:1}
+  100%{transform:translateY(-105%);opacity:.98}
+}
+@keyframes coverContentsLift{
+  0%{transform:translateY(0);opacity:1}
+  100%{transform:translateY(-18px);opacity:.65}
+}
+@media(prefers-reduced-motion:reduce){
+  .intro.is-opening{animation-duration:.01ms}
+  .intro.is-opening .intro-inner{animation:none}
+}
+
 </style><link rel="preload" as="image" href="brahmopadesham-clipart-2.png" fetchpriority="high">
 </head>
 <body>
@@ -479,7 +502,29 @@ document.querySelectorAll('img.portrait').forEach(function(img){
   if(source && source.startsWith('data:image/')) img.setAttribute('src',source.replace(/\s/g,''));
 });
 
-function openInvite(){document.getElementById('intro').style.display='none';document.getElementById('site').classList.add('show');window.scrollTo(0,0);for(let i=0;i<24;i++){let s=document.createElement('i');s.className='spark';s.style.left=Math.random()*100+'vw';s.style.animationDuration=(5+Math.random()*7)+'s';s.style.animationDelay=Math.random()*5+'s';document.body.appendChild(s)}}
+function openInvite(){
+ const cover=document.getElementById('intro');
+ const invitation=document.getElementById('site');
+ const button=cover.querySelector('.open');
+ if(cover.classList.contains('is-opening'))return;
+ if(button)button.disabled=true;
+ invitation.classList.add('show');
+ cover.classList.add('is-opening');
+ window.scrollTo(0,0);
+ cover.addEventListener('animationend',function finishReveal(event){
+  if(event.animationName!=='curtainRaise')return;
+  cover.style.display='none';
+  cover.classList.remove('is-opening');
+  window.scrollTo(0,0);
+ },{once:false});
+ for(let i=0;i<24;i++){
+  let s=document.createElement('i');s.className='spark';
+  s.style.left=Math.random()*100+'vw';
+  s.style.animationDuration=(5+Math.random()*7)+'s';
+  s.style.animationDelay=Math.random()*5+'s';
+  document.body.appendChild(s);
+ }
+}
 function shareInvite(){if(navigator.share){navigator.share({title:'Samartha · Brahmopadesha',text:'Please join us and bless Samartha on the auspicious occasion of his Brahmopadesha on 20 January 2027 at Baregundi.'}).catch(()=>{})}else if(navigator.clipboard){navigator.clipboard.writeText('Samartha’s Brahmopadesha\n20 January 2027 · Muhurtham 9:55 AM\nBaregundi · Lunch 12:30 PM onwards').then(()=>alert('Invitation details copied.'))}}
 
 /* Live countdown to the ceremony: local time in India */
