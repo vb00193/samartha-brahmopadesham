@@ -432,28 +432,40 @@ body{font-family:'Lora',serif}
 }
 
 
-/* Curtain-raiser transition: the opening cover lifts upward to reveal the invitation */
+/* Accordion-style curtain lift: the cover gathers into soft horizontal folds */
 .intro.is-opening{
   position:fixed;inset:0;z-index:50;width:100%;height:100svh;min-height:100svh;
-  transform-origin:top center;will-change:transform,opacity;
-  box-shadow:0 28px 55px #2b101b35;
-  animation:curtainRaise 1.45s cubic-bezier(.72,0,.22,1) forwards;
+  transform-origin:top center;will-change:transform,opacity,filter;
+  box-shadow:0 30px 60px #2b101b42;
+  animation:curtainAccordion 1.7s cubic-bezier(.68,0,.24,1) forwards;
+  background-image:
+    repeating-linear-gradient(90deg,transparent 0 34px,#8d6a3d0b 36px,#fff9ee66 43px,transparent 54px),
+    radial-gradient(ellipse at 50% 35%,#fffaf2 0,#f5ead7 58%,#ead9bd 100%);
 }
-.intro.is-opening .intro-inner{animation:coverContentsLift 1.05s ease-in forwards}
-@keyframes curtainRaise{
-  0%{transform:translateY(0);opacity:1}
-  72%{opacity:1}
-  100%{transform:translateY(-105%);opacity:.98}
+.intro.is-opening .intro-inner{animation:curtainContentFold .75s ease-in forwards}
+.intro.is-opening:before,.intro.is-opening:after{
+  animation:curtainBorderFold 1.45s ease-in forwards;
 }
-@keyframes coverContentsLift{
-  0%{transform:translateY(0);opacity:1}
-  100%{transform:translateY(-18px);opacity:.65}
+@keyframes curtainAccordion{
+  0%{transform:perspective(1200px) rotateX(0) scaleY(1);opacity:1;filter:brightness(1)}
+  24%{transform:perspective(1200px) rotateX(-10deg) scaleY(.88);opacity:1;filter:brightness(1.02)}
+  48%{transform:perspective(1200px) rotateX(24deg) scaleY(.66);opacity:1;filter:brightness(1.04)}
+  72%{transform:perspective(1200px) rotateX(-32deg) scaleY(.38);opacity:.92;filter:brightness(1.08)}
+  100%{transform:perspective(1200px) rotateX(76deg) scaleY(.06);opacity:0;filter:brightness(1.12)}
+}
+@keyframes curtainContentFold{
+  0%{transform:translateY(0) scale(1);opacity:1}
+  100%{transform:translateY(-24px) scale(.96);opacity:0}
+}
+@keyframes curtainBorderFold{
+  0%{opacity:1}
+  65%{opacity:.55}
+  100%{opacity:0}
 }
 @media(prefers-reduced-motion:reduce){
   .intro.is-opening{animation-duration:.01ms}
   .intro.is-opening .intro-inner{animation:none}
 }
-
 </style><link rel="preload" as="image" href="brahmopadesham-clipart-2.png" fetchpriority="high">
 </head>
 <body>
