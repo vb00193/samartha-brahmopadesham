@@ -555,9 +555,9 @@ body{font-family:'Lora',serif}
 }
 \n/* Visible names beneath the two deities on the opening page */\n.intro .deity-label{font-family:"Cinzel",serif;color:#6b2634;font-size:clamp(11px,2.2vw,15px);font-weight:600;letter-spacing:.035em;line-height:1.35;margin:11px 4px 0;text-align:center}\n@media(max-width:420px){.intro .deity-label{font-size:10px;letter-spacing:0;margin-top:9px}}\n
 /* Multiple ready-to-send WhatsApp wishes for different guest relationships */
-.wish-options{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;max-width:590px;margin:0 auto}
-.wish-options .wishes-button{min-width:205px;flex:1 1 205px}
-@media(max-width:520px){.wish-options{flex-direction:column;align-items:stretch;gap:9px}.wish-options .wishes-button{width:100%;min-width:0}}
+.wish-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:520px;margin:0 auto;align-items:stretch}
+.wish-options .wishes-button{width:100%;min-width:0;min-height:52px;padding:13px 18px;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.35;white-space:normal}
+@media(max-width:520px){.wish-options{grid-template-columns:minmax(0,1fr);gap:10px;max-width:360px}.wish-options .wishes-button{min-height:48px}}
 </style><link rel="preload" as="image" href="brahmopadesham-clipart-2.png" fetchpriority="high">
 </head>
 <body>
