@@ -115,6 +115,18 @@
 .intro h1{font-size:clamp(32px,6.5vw,50px);line-height:1.08}
 .intro .sub{font-size:19px}
 .intro .sub span{font-size:clamp(38px,7vw,54px);line-height:1.05}
+
+
+/* Refined invitation typography: engraved-style headings with graceful, readable body text */
+body{font-family:'Lora',serif}
+.hero .lead,.card p,.bridge-copy,.detail span,.closing p{font-family:'Lora',serif}
+.hero h2,.intro h1,.card h3,.name,.name-note,.family,.blessings,.detail strong,.closing h3,.deity-label{
+  font-family:'Cinzel',serif;
+}
+.hero h2{font-weight:600;letter-spacing:.025em}
+.name{letter-spacing:.025em}
+.card h3{letter-spacing:.035em}
+.name-note{letter-spacing:.09em}
 </style></head>
 <body>
 <section class="intro" id="intro"><div class="intro-sparkles" aria-hidden="true"></div><div class="intro-inner"><div class="rule"></div><div class="deity-pair"><div class="deity-card"><div class="deity-frame"><img src="480767999_1055614833264157_4630654355777426632_n.jpg" alt="Sri Shankaranarayana"></div><div class="deity-label">Sri Shankaranarayana</div></div><div class="deity-card"><div class="deity-frame"><img src="InDown.ai_590399013_17900615469345879_3956352712601490527_n.jpg" alt="Sri Brahmi Durga Parameshwari"></div><div class="deity-label">Sri Brahmi Durga Parameshwari</div></div></div><div class="blessing-bridge"><span class="bridge-line"></span><span class="bridge-star">✦</span><span class="bridge-copy">Blessed by Lord Shankaranarayana<br>and Goddess Brahmi Durga Parameshwari</span><span class="bridge-star">✦</span><span class="bridge-line"></span></div><h1>Brahmopadesha</h1><div class="sub">of <span>Chi. Samartha</span></div><p style="font-family:'Cinzel',serif;font-size:20px;color:#765d40;margin-top:18px">A day of learning, blessings and new beginnings</p><div class="open-cue" aria-hidden="true"><span class="cue-hand">👇</span><span class="cue-label">Tap here to open</span></div><button class="open" onclick="openInvite()">Open the Invitation</button><div class="hint">20 JANUARY 2027 · BAREGUNDI</div></div></section>
@@ -150,14 +162,3 @@ document.querySelectorAll('img.portrait').forEach(function(img){
 function openInvite(){document.getElementById('intro').style.display='none';document.getElementById('site').classList.add('show');window.scrollTo(0,0);for(let i=0;i<24;i++){let s=document.createElement('i');s.className='spark';s.style.left=Math.random()*100+'vw';s.style.animationDuration=(5+Math.random()*7)+'s';s.style.animationDelay=Math.random()*5+'s';document.body.appendChild(s)}}
 function shareInvite(){if(navigator.share){navigator.share({title:'Samartha · Brahmopadesha',text:'Please join us and bless Samartha on the auspicious occasion of his Brahmopadesha on 20 January 2027 at Baregundi.'}).catch(()=>{})}else if(navigator.clipboard){navigator.clipboard.writeText('Samartha’s Brahmopadesha\n20 January 2027 · Muhurtham 9:55 AM\nBaregundi · Lunch 12:30 PM onwards').then(()=>alert('Invitation details copied.'))}}
 </script></body></html>
-
-/* Refined invitation typography: engraved-style headings with graceful, readable body text */
-body{font-family:'Lora',serif}
-.hero .lead,.card p,.bridge-copy,.detail span,.closing p{font-family:'Lora',serif}
-.hero h2,.intro h1,.card h3,.name,.name-note,.family,.blessings,.detail strong,.closing h3,.deity-label{
-  font-family:'Cinzel',serif;
-}
-.hero h2{font-weight:600;letter-spacing:.025em}
-.name{letter-spacing:.025em}
-.card h3{letter-spacing:.035em}
-.name-note{letter-spacing:.09em}
