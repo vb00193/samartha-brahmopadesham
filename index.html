@@ -16,16 +16,16 @@
 .intro-inner:before{top:4px;left:-30px;transform:rotate(-28deg)}
 .intro-inner:after{top:4px;right:-30px;transform:scaleX(-1) rotate(-28deg)}
 .intro .eyebrow{font-size:10px;letter-spacing:.24em;color:#866438;margin-top:24px}
-.deity-frame{width:100%;height:clamp(190px,39vw,250px);padding:0;border-radius:46% 46% 5px 5px;border:1px solid var(--gold);box-shadow:0 10px 26px #42121f20,0 0 0 5px #b18a4b12;animation:frameGlow 6s ease-in-out infinite}
+.deity-frame{width:100%;height:clamp(190px,39vw,250px);padding:0;border-radius:46% 46% 5px 5px;border:2px solid #a77a32;outline:1px solid #d8bb7c;outline-offset:3px;box-shadow:0 0 0 6px #b18a4b18,0 10px 28px #42121f28,0 0 18px #c39a542e;animation:frameGlow 6s ease-in-out infinite}
 .deity-card:nth-child(2) .deity-frame{animation-delay:1.4s}
 .deity-card img{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;object-position:center;border-radius:inherit;animation:deityFloat 7s ease-in-out infinite;transform-origin:50% 55%}
 .deity-card:nth-child(2) img{animation-delay:1.2s}
-.deity-frame:before,.deity-frame:after{font-size:19px;text-shadow:0 0 9px #c59c5c66}
+.deity-frame:before,.deity-frame:after{font-size:20px;color:#f4dfad;text-shadow:0 1px 3px #5c3a12,0 0 10px #d6b36d}
 .blessing-bridge{margin-top:25px}
 .intro h1{text-shadow:0 2px 0 #fff8ed,0 8px 22px #641c2c12}
 .intro .sub{letter-spacing:.13em}
 @keyframes deityFloat{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-4px) scale(1.012)}}
-@keyframes frameGlow{0%,100%{box-shadow:0 10px 26px #42121f20,0 0 0 5px #b18a4b12}50%{box-shadow:0 12px 30px #42121f25,0 0 0 7px #b18a4b1c,0 0 22px #c6a56a30}}
+@keyframes frameGlow{0%,100%{box-shadow:0 0 0 6px #b18a4b18,0 10px 28px #42121f28,0 0 18px #c39a542e}50%{box-shadow:0 0 0 7px #b18a4b24,0 12px 30px #42121f30,0 0 25px #d0ad6b55}}
 @media(prefers-reduced-motion:reduce){.deity-frame,.deity-card img{animation:none}}
 @media(max-width:520px){.intro-inner:before{left:-12px;font-size:30px}.intro-inner:after{right:-12px;font-size:30px}}
 </style></head>
