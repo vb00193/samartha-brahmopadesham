@@ -43,6 +43,19 @@
 @keyframes pointDown{0%,100%{transform:translateY(-2px)}50%{transform:translateY(5px)}}
 @keyframes buttonGlow{0%,100%{box-shadow:0 8px 22px #42121f24,0 0 0 0 #b18a4b00}50%{box-shadow:0 9px 25px #42121f30,0 0 0 5px #b18a4b20}}
 @media(prefers-reduced-motion:reduce){.cue-hand,.open{animation:none}}
+
+/* Ornate, invitation-like treatment for the opening button */
+.open{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:13px;
+  min-width:230px;padding:16px 38px;margin-top:34px;
+  color:#fff8eb;background:linear-gradient(135deg,#76283a 0%,#571827 48%,#76283a 100%);
+  border:1px solid #d5b36f;border-radius:5px;outline:1px solid #a77a32;outline-offset:3px;
+  letter-spacing:.16em;font-size:10px;font-weight:600;
+  box-shadow:0 8px 22px #42121f2b,inset 0 1px 0 #ffffff25;
+  transition:transform .25s ease,background .25s ease,box-shadow .25s ease}
+.open:before,.open:after{content:"✦";font-size:12px;line-height:1;color:#e6c98c;text-shadow:0 0 8px #e6c98c55}
+.open:hover{transform:translateY(-3px);background:linear-gradient(135deg,#853247,#4d1422 50%,#853247);box-shadow:0 12px 27px #42121f38,inset 0 1px 0 #ffffff30}
+.open:focus-visible{outline:2px solid #8f672f;outline-offset:6px}
+@media(max-width:420px){.open{min-width:215px;padding:15px 28px;gap:10px}}
 </style></head>
 <body>
 <section class="intro" id="intro"><div class="intro-inner"><div class="rule"></div><div class="deity-pair"><div class="deity-card"><div class="deity-frame"><img src="480767999_1055614833264157_4630654355777426632_n.jpg" alt="Sri Shankaranarayana"></div><div class="deity-label">Sri Shankaranarayana</div></div><div class="deity-card"><div class="deity-frame"><img src="InDown.ai_590399013_17900615469345879_3956352712601490527_n.jpg" alt="Sri Brahmi Durga Parameshwari"></div><div class="deity-label">Sri Brahmi Durga Parameshwari</div></div></div><div class="blessing-bridge"><span class="bridge-line"></span><span class="bridge-star">✦</span><span class="bridge-copy">Blessed by Lord Shankaranarayana<br>and Goddess Brahmi Durga Parameshwari</span><span class="bridge-star">✦</span><span class="bridge-line"></span></div><h1>Brahmopadesha</h1><div class="sub">of <span>Samartha</span></div><p style="font-family:'Cormorant Garamond',serif;font-size:20px;color:#765d40;margin-top:18px">A day of learning, blessings and new beginnings</p><div class="open-cue" aria-hidden="true"><span class="cue-hand">👇</span><span class="cue-label">Tap here to open</span></div><button class="open" onclick="openInvite()">Open the Invitation</button><div class="hint">20 JANUARY 2027 · BAREGUNDI</div></div></section>
