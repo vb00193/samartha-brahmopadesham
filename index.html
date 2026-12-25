@@ -250,6 +250,16 @@ body{font-family:'Lora',serif}
 }
 
 
+/* Dedicated location panel, separate from ceremony timings */
+.site .location-section{padding-top:12px;padding-bottom:38px}
+.site .location-section .card{max-width:720px;padding-top:42px;padding-bottom:42px}
+.site .location-section .card h3{margin-bottom:18px}
+.site .location-name{font-family:'Cinzel',serif;font-size:clamp(24px,4vw,31px);color:#5b1928;letter-spacing:.04em}
+.site .location-section .card p{margin:10px auto 18px}
+.site .map-link{display:inline-block;position:relative;z-index:2;color:#7b5123;font-family:'Cinzel',serif;font-size:11px;font-weight:600;letter-spacing:.055em;text-decoration:none;border:1px solid #b18a4b;padding:13px 20px;background:linear-gradient(145deg,#fffdf8,#f4e8d2);transition:color .2s,border-color .2s,transform .2s}
+.site .map-link:hover{color:#641c2c;border-color:#641c2c;transform:translateY(-1px)}
+@media(max-width:520px){.site .location-section{padding:8px 20px 30px}.site .location-section .card{padding:34px 22px}}
+
 /* Clickable map directions and live countdown */
 .site .venue-detail{grid-column:1 / -1}
 .site .map-link{
@@ -289,7 +299,8 @@ body{font-family:'Lora',serif}
 <main class="site" id="site">
 <header class="hero"><div class="kicker">Sri Shankaranarayana Prasanna</div><h2>Brahmopadesha Ceremony</h2><p class="lead">With the divine grace of Sri Shankaranarayana and the blessings of our elders, the Chatra Family of Baregundi cordially invite you and your family to join us on this auspicious occasion.</p><div class="name">Chi. Samartha</div><div class="name-note">Brahmopadesha</div><div class="clipart-wrap"><img class="brahmopadesha-clipart" src="brahmopadesham-clipart-2.png" alt="Traditional illustration of a young boy seated in prayer during Brahmopadesha"></div><div class="rule"></div></header>
 <section class="section"><div class="card"><div class="family-label">Grandson of</div><div class="blessings">Ganapati Chatra &amp; Saroja</div><div class="rule"></div><div class="family-label">Son of</div><div class="family">Umesh Chatra &amp; Uma Chatra</div><p>We would be delighted to have you with us as Chi. Samartha takes this important step in his spiritual journey.</p></div></section>
-<section class="section" style="padding-top:8px"><div class="card"><h3>Ceremony Details</h3><div class="details"><div class="detail"><small>Date</small><strong>Wednesday<br>20 January 2027</strong></div><div class="detail"><small>Muhurtham</small><strong>9:55 AM</strong><span>Auspicious time</span></div><div class="detail venue-detail"><small>Venue</small><strong>Baregundi</strong><a class="map-link" href="https://maps.app.goo.gl/rrXJCCuHmj6nw7kf8" target="_blank" rel="noopener noreferrer">Click here for location &amp; directions ↗</a></div><div class="detail"><small>Lunch</small><strong>12:30 PM onwards</strong></div></div></div></section>
+<section class="section" style="padding-top:8px"><div class="card"><h3>Ceremony Details</h3><div class="details"><div class="detail"><small>Date</small><strong>Wednesday<br>20 January 2027</strong></div><div class="detail"><small>Muhurtham</small><strong>9:55 AM</strong><span>Auspicious time</span></div><div class="detail"><small>Lunch</small><strong>12:30 PM onwards</strong></div></div></div></section>
+<section class="section location-section"><div class="card"><h3>Location &amp; Directions</h3><div class="location-name">Baregundi</div><p>We look forward to welcoming you at the venue.</p><a class="map-link location-button" href="https://maps.app.goo.gl/rrXJCCuHmj6nw7kf8" target="_blank" rel="noopener noreferrer">Click here for location &amp; directions ↗</a></div></section>
 <section class="countdown-section" aria-label="Countdown to the Brahmopadesha ceremony">
   <div class="countdown-card">
     <div class="countdown-ornament">✧ &nbsp; ✦ &nbsp; ✧</div>
