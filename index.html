@@ -250,6 +250,18 @@ body{font-family:'Lora',serif}
 }
 
 
+/* Map preview and three evenly aligned ceremony detail tiles */
+.site .details{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+.site .detail{min-width:0;height:100%;min-height:120px}
+.site .detail strong{overflow-wrap:anywhere}
+.site .map-frame{width:100%;aspect-ratio:16/9;max-height:330px;margin:20px auto 22px;border:1px solid #c4a05f;padding:5px;background:#fffaf1;box-shadow:0 5px 18px #42121f12;overflow:hidden}
+.site .map-frame iframe{display:block;width:100%;height:100%;border:0}
+@media(max-width:620px){
+ .site .details{grid-template-columns:1fr}
+ .site .detail{min-height:100px}
+ .site .map-frame{aspect-ratio:4/3}
+}
+
 /* Dedicated location panel, separate from ceremony timings */
 .site .location-section{padding-top:12px;padding-bottom:38px}
 .site .location-section .card{max-width:720px;padding-top:42px;padding-bottom:42px}
@@ -293,14 +305,15 @@ body{font-family:'Lora',serif}
  .count-unit span{font-size:8px;letter-spacing:.1em}
 }
 
-</style></head>
+</style><link rel="preload" as="image" href="brahmopadesham-clipart-2.png" fetchpriority="high">
+</head>
 <body>
 <section class="intro" id="intro"><div class="intro-sparkles" aria-hidden="true"></div><div class="intro-inner"><div class="rule"></div><div class="deity-pair"><div class="deity-card"><div class="deity-frame"><img src="480767999_1055614833264157_4630654355777426632_n.jpg" alt="Sri Shankaranarayana"></div><div class="deity-label">Sri Shankaranarayana</div></div><div class="deity-card"><div class="deity-frame"><img src="InDown.ai_590399013_17900615469345879_3956352712601490527_n.jpg" alt="Sri Brahmi Durga Parameshwari"></div><div class="deity-label">Sri Brahmi Durga Parameshwari</div></div></div><div class="blessing-bridge"><span class="bridge-line"></span><span class="bridge-star">✦</span><span class="bridge-copy">Blessed by Lord Shankaranarayana<br>and Goddess Brahmi Durga Parameshwari</span><span class="bridge-star">✦</span><span class="bridge-line"></span></div><h1>Brahmopadesha</h1><div class="sub">of <span>Chi. Samartha</span></div><p style="font-family:'Cinzel',serif;font-size:20px;color:#765d40;margin-top:18px">A day of learning, blessings and new beginnings</p><div class="open-cue" aria-hidden="true"><span class="cue-hand">👇</span><span class="cue-label">Tap here to open</span></div><button class="open" onclick="openInvite()">Open the Invitation</button><div class="hint">20 JANUARY 2027 · BAREGUNDI</div></div></section>
 <main class="site" id="site">
-<header class="hero"><div class="kicker">Sri Shankaranarayana Prasanna</div><h2>Brahmopadesha Ceremony</h2><p class="lead">With the divine grace of Sri Shankaranarayana and the blessings of our elders, the Chatra Family of Baregundi cordially invite you and your family to join us on this auspicious occasion.</p><div class="name">Chi. Samartha</div><div class="name-note">Brahmopadesha</div><div class="clipart-wrap"><img class="brahmopadesha-clipart" src="brahmopadesham-clipart-2.png" alt="Traditional illustration of a young boy seated in prayer during Brahmopadesha"></div><div class="rule"></div></header>
+<header class="hero"><div class="kicker">Sri Shankaranarayana Prasanna</div><h2>Brahmopadesha Ceremony</h2><p class="lead">With the divine grace of Sri Shankaranarayana and the blessings of our elders, the Chatra Family of Baregundi cordially invite you and your family to join us on this auspicious occasion.</p><div class="name">Chi. Samartha</div><div class="name-note">Brahmopadesha</div><div class="clipart-wrap"><img class="brahmopadesha-clipart" src="brahmopadesham-clipart-2.png" alt="Traditional illustration of a young boy seated in prayer during Brahmopadesha" loading="eager" decoding="async" fetchpriority="high"></div><div class="rule"></div></header>
 <section class="section"><div class="card"><div class="family-label">Grandson of</div><div class="blessings">Ganapati Chatra &amp; Saroja</div><div class="rule"></div><div class="family-label">Son of</div><div class="family">Umesh Chatra &amp; Uma Chatra</div><p>We would be delighted to have you with us as Chi. Samartha takes this important step in his spiritual journey.</p></div></section>
 <section class="section" style="padding-top:8px"><div class="card"><h3>Ceremony Details</h3><div class="details"><div class="detail"><small>Date</small><strong>Wednesday<br>20 January 2027</strong></div><div class="detail"><small>Muhurtham</small><strong>9:55 AM</strong><span>Auspicious time</span></div><div class="detail"><small>Lunch</small><strong>12:30 PM onwards</strong></div></div></div></section>
-<section class="section location-section"><div class="card"><h3>Location &amp; Directions</h3><div class="location-name">Baregundi</div><p>We look forward to welcoming you at the venue.</p><a class="map-link location-button" href="https://maps.app.goo.gl/rrXJCCuHmj6nw7kf8" target="_blank" rel="noopener noreferrer">Click here for location &amp; directions ↗</a></div></section>
+<section class="section location-section"><div class="card"><h3>Location &amp; Directions</h3><div class="location-name">Baregundi</div><p>We look forward to welcoming you at the venue.</p><div class="map-frame"><iframe title="Map showing the Brahmopadesha venue at Baregundi" src="https://www.google.com/maps?output=embed&amp;q=https%3A%2F%2Fmaps.app.goo.gl%2FrrXJCCuHmj6nw7kf8" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div><a class="map-link location-button" href="https://maps.app.goo.gl/rrXJCCuHmj6nw7kf8" target="_blank" rel="noopener noreferrer">Click here for location &amp; directions ↗</a></div></section>
 <section class="countdown-section" aria-label="Countdown to the Brahmopadesha ceremony">
   <div class="countdown-card">
     <div class="countdown-ornament">✧ &nbsp; ✦ &nbsp; ✧</div>
