@@ -513,6 +513,46 @@ body{font-family:'Lora',serif}
 .site .scroll-cue.is-hidden{opacity:0;transform:translateY(-7px);pointer-events:none}
 @keyframes scrollNudge{0%,100%{transform:translateY(-2px)}50%{transform:translateY(5px)}}
 @media(prefers-reduced-motion:reduce){.site .scroll-chevron{animation:none}}
+
+\n\n/* Final mobile and finishing refinements: preserve the existing design, improve comfort and legibility */
+.site .hero{padding-left:clamp(20px,5vw,34px);padding-right:clamp(20px,5vw,34px)}
+.site .section{padding-left:clamp(18px,4vw,28px);padding-right:clamp(18px,4vw,28px)}
+.site .card,.countdown-card,.wishes-card{overflow:visible}
+.site .card p,.site .hero .lead,.wishes-card p{ text-wrap:pretty }
+.site .map-frame{width:100%;max-width:100%;min-width:0}
+.site .map-link,.wishes-button{min-height:44px;align-items:center;justify-content:center}
+.site .closing{padding-left:clamp(24px,6vw,40px);padding-right:clamp(24px,6vw,40px)}
+.site .closing .family-signature{line-height:1.5}
+@media(max-width:620px){
+ .site .hero{padding-top:46px;padding-bottom:30px}
+ .site .hero .lead{max-width:35em}
+ .site .section{padding-top:27px;padding-bottom:27px}
+ .site .card{width:100%;max-width:100%;padding-left:clamp(20px,6vw,28px);padding-right:clamp(20px,6vw,28px)}
+ .site .section:first-of-type .card{padding-top:39px}
+ .site .details{grid-template-columns:minmax(0,1fr);gap:10px}
+ .site .detail{min-height:unset;padding:16px 12px}
+ .site .countdown-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+ .site .count-unit{min-width:0;padding:12px 2px 10px}
+ .site .count-unit strong{font-size:clamp(21px,7vw,30px)}
+ .site .count-unit span{font-size:clamp(7px,2vw,8px);letter-spacing:.08em}
+ .site .map-frame{aspect-ratio:1/1;max-height:300px}
+ .site .map-link,.wishes-button{max-width:100%;padding:13px 18px;font-size:10px;line-height:1.5}
+ .wishes-card{padding:30px clamp(18px,5vw,24px)}
+ .site .closing{padding-top:44px;padding-bottom:48px}
+ .site .closing .family-signature{max-width:100%;padding:7px 16px}
+}
+@media(max-width:360px){
+ .site .countdown-grid{gap:4px}
+ .site .count-unit strong{font-size:21px}
+ .site .count-unit span{font-size:7px}
+ .site .hero h2{font-size:27px}
+ .site .name{font-size:34px}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ .site .scroll-chevron{animation:none}
+ .wishes-button,.site .map-link{transition:none}
+}
 </style><link rel="preload" as="image" href="brahmopadesham-clipart-2.png" fetchpriority="high">
 </head>
 <body>
