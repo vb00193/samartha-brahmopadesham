@@ -4,6 +4,15 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#5c1725"><meta name="description" content="Brahmopadesha invitation of Chi. Samartha — 20 January 2027, Baregundi.">
 <title>Chi. Samartha · Brahmopadesha</title>
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-P0G37T8C42"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-P0G37T8C42');
+</script>
+
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Lora:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -581,8 +590,8 @@ body{font-family:'Lora',serif}
     <div class="countdown-date">20 January 2027 &nbsp; · &nbsp; 9:55 AM</div>
   </div>
 </section>
-<section class="section location-section"><div class="card"><h3>Location &amp; Directions</h3><div class="location-name">Baregundi</div><p class="swagraha-note">The ceremony will take place at our family residence in Baregundi.</p><p>We look forward to welcoming you at the venue.</p><div class="map-frame"><iframe title="Map showing the Brahmopadesha venue at Baregundi" src="https://www.google.com/maps?q=PWW7%2BRFC%2C%20Kamalashile%20Proper%2C%20Karnataka&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div><a class="map-link location-button" href="https://www.google.com/maps/search/?api=1&amp;query=PWW7%2BRFC%2C%20Kamalashile%20Proper%2C%20Karnataka" target="_blank" rel="noopener noreferrer">Click here for location &amp; directions ↗</a></div></section>
-<section class="wishes-section"><div class="wishes-card"><div class="wishes-ornament">✧ &nbsp; ✦ &nbsp; ✧</div><h3>Send Your Wishes</h3><p>Your blessings and good wishes will make this occasion even more special. Share a message with the Chatra Family.</p><a class="wishes-button" href="https://wa.me/918762822949?text=Warmest%20wishes%20to%20Chi.%20Samartha%20on%20his%20Brahmopadesha.%20May%20he%20be%20blessed%20with%20knowledge%2C%20wisdom%20and%20a%20bright%20future.%20Heartfelt%20best%20wishes%20to%20the%20Chatra%20Family." target="_blank" rel="noopener noreferrer"><span aria-hidden="true">✧</span> Send a WhatsApp Wish</a></div></section>
+<section class="section location-section"><div class="card"><h3>Location &amp; Directions</h3><div class="location-name">Baregundi</div><p class="swagraha-note">The ceremony will take place at our family residence in Baregundi.</p><p>We look forward to welcoming you at the venue.</p><div class="map-frame"><iframe title="Map showing the Brahmopadesha venue at Baregundi" src="https://www.google.com/maps?q=PWW7%2BRFC%2C%20Kamalashile%20Proper%2C%20Karnataka&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div><a class="map-link location-button" href="https://www.google.com/maps/search/?api=1&amp;query=PWW7%2BRFC%2C%20Kamalashile%20Proper%2C%20Karnataka" onclick="gtag('event','location_directions_click',{page_language:'English'})" target="_blank" rel="noopener noreferrer">Click here for location &amp; directions ↗</a></div></section>
+<section class="wishes-section"><div class="wishes-card"><div class="wishes-ornament">✧ &nbsp; ✦ &nbsp; ✧</div><h3>Send Your Wishes</h3><p>Your blessings and good wishes will make this occasion even more special. Share a message with the Chatra Family.</p><a class="wishes-button" href="https://wa.me/918762822949?text=Warmest%20wishes onclick="gtag('event','whatsapp_wish_click',{page_language:'English'})"%20to%20Chi.%20Samartha%20on%20his%20Brahmopadesha.%20May%20he%20be%20blessed%20with%20knowledge%2C%20wisdom%20and%20a%20bright%20future.%20Heartfelt%20best%20wishes%20to%20the%20Chatra%20Family." target="_blank" rel="noopener noreferrer"><span aria-hidden="true">✧</span> Send a WhatsApp Wish</a></div></section>
 <section class="closing"><div class="gold">We look forward to your gracious presence and good wishes.</div><h3>With regards</h3><p class="family-signature">The Chatra Family</p><p>Baregundi</p></section>
 </main>
 <script>
@@ -615,6 +624,7 @@ function openInvite(){
  const invitation=document.getElementById('site');
  const button=cover.querySelector('.open');
  if(cover.classList.contains('is-opening'))return;
+  if(typeof gtag==='function')gtag('event','open_invitation',{page_language:'English'});
  if(button)button.disabled=true;
  invitation.classList.add('show');
  cover.classList.add('is-opening');
